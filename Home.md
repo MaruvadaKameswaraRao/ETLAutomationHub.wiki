@@ -1,0 +1,1 @@
+Welcome to the ETLAutomationHub wiki! This repository is designed to automate ETL (Extract, Transform, Load) processes, making data pipeline management easier and more efficient. Below you'll find detailed documentation to help you get started, understand the architecture, and contribute to the project.
